@@ -1,0 +1,2445 @@
+
+[11:03:45 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","compulsory":true,"init":"spectra-blocks\/spectra-blocks.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","compulsory":true,"init":"sureforms\/sureforms.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","compulsory":false,"init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","compulsory":false,"init":"surecookie\/surecookie.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"OttoKit","slug":"suretriggers","compulsory":false,"init":"suretriggers\/suretriggers.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","compulsory":true,"init":"spectra-blocks\/spectra-blocks.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","compulsory":true,"init":"sureforms\/sureforms.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","compulsory":false,"init":"surerank\/surerank.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","compulsory":false,"init":"surecookie\/surecookie.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"OttoKit","slug":"suretriggers","compulsory":false,"init":"suretriggers\/suretriggers.php","optional":true,"action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[11:04:04 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","init":"sureforms\/sureforms.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"SureTriggers","slug":"suretriggers","init":"suretriggers\/suretriggers.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","init":"sureforms\/sureforms.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"SureTriggers","slug":"suretriggers","init":"suretriggers\/suretriggers.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[11:04:04 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"\/var\/www\/html\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"\/var\/www\/html\/wp-content\/uploads"}
+[11:04:04 UTC] [INFO] Starting import process | Context: {"template_type":"ai","uuid":"4e45ee40-81ef-4a6e-83a7-5a5f58ea4604"}
+[11:04:04 UTC] [INFO] AI import started flag set | Context: {"uuid":"4e45ee40-81ef-4a6e-83a7-5a5f58ea4604"}
+[11:04:04 UTC] [INFO] Started Import Process
+[11:04:04 UTC] [INFO] # System Details: 
+[11:04:04 UTC] [INFO] Debug Mode 		: Disabled
+[11:04:04 UTC] [INFO] Operating System 	: Linux
+[11:04:04 UTC] [INFO] Software 		: Apache/2.4.72 (Debian)
+[11:04:04 UTC] [INFO] MySQL version 		: 8.0.46
+[11:04:04 UTC] [INFO] XML Reader 		: Yes
+[11:04:04 UTC] [INFO] PHP Version 		: 8.3.38
+[11:04:04 UTC] [INFO] PHP Max Input Vars 	: 1000
+[11:04:04 UTC] [INFO] PHP Max Post Size 	: 8M
+[11:04:04 UTC] [INFO] PHP Extension GD 	: Yes
+[11:04:04 UTC] [INFO] PHP Max Execution Time 	: 30
+[11:04:04 UTC] [INFO] Max Upload Size 	: 2 MB
+[11:04:04 UTC] [INFO] Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+[11:04:04 UTC] [INFO] Timezone 		: 0
+[11:04:04 UTC] [INFO] -----
+[11:04:04 UTC] [INFO] Importing Started! - 11:04:04 UTC
+[11:04:04 UTC] [INFO] ---
+[11:04:04 UTC] [INFO] WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+[11:04:04 UTC] [INFO] https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+[11:04:04 UTC] [INFO] ---
+[11:04:04 UTC] [SUCCESS] Import process start flag set successfully | Context: {"template_type":"ai"}
+[11:04:04 UTC] [SUCCESS] {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","init":"sureforms\/sureforms.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"SureTriggers","slug":"suretriggers","init":"suretriggers\/suretriggers.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false} | Context: {"required_plugins":{"active":[],"inactive":[],"notinstalled":[{"name":"Spectra Blocks","slug":"spectra-blocks","init":"spectra-blocks\/spectra-blocks.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=spectra-blocks&_wpnonce=86b58cbc9e"},{"name":"SureForms","slug":"sureforms","init":"sureforms\/sureforms.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=sureforms&_wpnonce=3ba86d79b2"},{"name":"SureRank","slug":"surerank","init":"surerank\/surerank.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surerank&_wpnonce=bb165157ee"},{"name":"SureCookie","slug":"surecookie","init":"surecookie\/surecookie.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=surecookie&_wpnonce=4e92c9c677"},{"name":"SureTriggers","slug":"suretriggers","init":"suretriggers\/suretriggers.php","action":"http:\/\/localhost:8080\/wp-admin\/update.php?action=install-plugin&plugin=suretriggers&_wpnonce=935abc8453"}]},"third_party_required_plugins":[],"update_avilable_plugins":[],"incompatible_plugins":[],"error":false}
+[11:04:05 UTC] [SUCCESS] {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"\/var\/www\/html\/wp-content\/uploads"} | Context: {"permissions":{"is_readable":true,"is_writable":true,"is_wp_filesystem":true},"directory":"\/var\/www\/html\/wp-content\/uploads"}
+[11:04:06 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:04:06 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:04:21 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:04:21 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:04:39 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[11:04:40 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:04:40 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:05:58 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:05:59 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[11:05:58 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:06:23 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[11:06:24 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:06:24 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:06:45 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[11:06:46 UTC] [INFO] Checking if plugin directory clearing is needed
+[11:06:46 UTC] [INFO] Plugin install clear directory - Not an Astra Sites request, skipping
+[11:07:01 UTC] [SUCCESS] Plugin Activated | Context: {"success":true,"status":"activated","message":"Plugin Activated"}
+[11:10:11 UTC] [INFO] --- 
+[11:10:11 UTC] [INFO] Starting import customizer settings
+[11:10:11 UTC] [INFO] Importing customizer settings | Context: {"settings_count":0}
+[11:10:11 UTC] [INFO] Fetched customizer data from site data | Context: {"settings_count":2}
+[11:10:11 UTC] [INFO] Starting customizer settings import | Context: {"settings_count":2}
+[11:10:11 UTC] [INFO] Validating customizer data keys | Context: {"keys":["astra-settings","custom-css"]}
+[11:10:11 UTC] [INFO] Old customizer data backed up
+[11:10:12 UTC] [SUCCESS] Astra theme settings updated | Context: {"option_key":"astra-settings"}
+[11:10:12 UTC] [SUCCESS] Custom CSS updated | Context: {"option_key":"custom-css"}
+[11:10:12 UTC] [SUCCESS] Customizer settings import completed successfully
+[11:10:12 UTC] [SUCCESS] Customizer settings imported successfully
+[11:10:17 UTC] [INFO] {"post_title":"Response XML","post_mime_type":"application\/xml","post_content":"","post_status":"private"}
+[11:10:17 UTC] [INFO] "\/var\/www\/html\/wp-content\/uploads\/2026\/12\/wxr-TuuKs8Wmc8ZCau9DVqtG.xml"
+[11:10:17 UTC] [INFO] 56
+[11:10:17 UTC] [INFO] Starting to parse XML file for import metadata | Context: {"xml_file_path":"\/var\/www\/html\/wp-content\/uploads\/2026\/12\/wxr-TuuKs8Wmc8ZCau9DVqtG.xml","xml_post_id":56}
+[11:10:17 UTC] [SUCCESS] XML file parsed successfully with import counts | Context: {"xml_file_path":"\/var\/www\/html\/wp-content\/uploads\/2026\/12\/wxr-TuuKs8Wmc8ZCau9DVqtG.xml","post_count":18,"media_count":21,"author_count":2,"comment_count":0,"term_count":7}
+[11:10:18 UTC] [INFO] WXR import process started | Context: {"xml_url_provided":false}
+[11:10:18 UTC] [INFO] Starting WXR file import process | Context: {"xml_url":"\/var\/www\/html\/wp-content\/uploads\/2026\/12\/wxr-TuuKs8Wmc8ZCau9DVqtG.xml","file_size":520083}
+[11:10:59 UTC] [SUCCESS] Post imported successfully: ID 633, Type: wp_navigation, Original ID: 4 | Context: {"post_id":633,"post_type":"wp_navigation","original_id":4,"post_title":"Navigation"}
+[11:11:08 UTC] [SUCCESS] Post imported successfully: ID 634, Type: page, Original ID: 19 | Context: {"post_id":634,"post_type":"page","original_id":19,"post_title":"Home"}
+[11:11:14 UTC] [SUCCESS] Post imported successfully: ID 635, Type: page, Original ID: 20 | Context: {"post_id":635,"post_type":"page","original_id":20,"post_title":"About"}
+[11:11:26 UTC] [SUCCESS] Post imported successfully: ID 636, Type: page, Original ID: 21 | Context: {"post_id":636,"post_type":"page","original_id":21,"post_title":"Menu"}
+[11:11:29 UTC] [SUCCESS] Post imported successfully: ID 637, Type: page, Original ID: 22 | Context: {"post_id":637,"post_type":"page","original_id":22,"post_title":"Contact"}
+[11:11:29 UTC] [SUCCESS] Post imported successfully: ID 638, Type: wp_global_styles, Original ID: 46 | Context: {"post_id":638,"post_type":"wp_global_styles","original_id":46,"post_title":"Custom Styles"}
+[11:11:29 UTC] [SUCCESS] Post imported successfully: ID 244, Type: post, Original ID: 244 | Context: {"post_id":244,"post_type":"post","original_id":244,"post_title":"Mastering the First Impression: Your intriguing post title goes here"}
+[11:11:30 UTC] [SUCCESS] Post imported successfully: ID 246, Type: post, Original ID: 246 | Context: {"post_id":246,"post_type":"post","original_id":246,"post_title":"The Art of Drawing Readers In: Your attractive post title goes here"}
+[11:11:31 UTC] [SUCCESS] Post imported successfully: ID 247, Type: post, Original ID: 247 | Context: {"post_id":247,"post_type":"post","original_id":247,"post_title":"Crafting Captivating Headlines: Your awesome post title goes here"}
+[11:11:31 UTC] [SUCCESS] Post imported successfully: ID 298, Type: wp_block, Original ID: 298 | Context: {"post_id":298,"post_type":"wp_block","original_id":298,"post_title":"Footer"}
+[11:11:31 UTC] [SUCCESS] Post imported successfully: ID 639, Type: wp_navigation, Original ID: 633 | Context: {"post_id":639,"post_type":"wp_navigation","original_id":633,"post_title":"Navigation"}
+[11:11:31 UTC] [SUCCESS] Post imported successfully: ID 640, Type: nav_menu_item, Original ID: 634 | Context: {"post_id":640,"post_type":"nav_menu_item","original_id":634,"post_title":"About"}
+[11:11:32 UTC] [SUCCESS] Post imported successfully: ID 641, Type: nav_menu_item, Original ID: 635 | Context: {"post_id":641,"post_type":"nav_menu_item","original_id":635,"post_title":"Menu"}
+[11:11:32 UTC] [SUCCESS] Post imported successfully: ID 642, Type: nav_menu_item, Original ID: 636 | Context: {"post_id":642,"post_type":"nav_menu_item","original_id":636,"post_title":"Contact"}
+[11:11:32 UTC] [SUCCESS] Post imported successfully: ID 643, Type: nav_menu_item, Original ID: 637 | Context: {"post_id":643,"post_type":"nav_menu_item","original_id":637,"post_title":"Home"}
+[11:11:40 UTC] [SUCCESS] Post imported successfully: ID 645, Type: page, Original ID: 639 | Context: {"post_id":645,"post_type":"page","original_id":639,"post_title":"Blog"}
+[11:11:40 UTC] [SUCCESS] Post imported successfully: ID 646, Type: nav_menu_item, Original ID: 640 | Context: {"post_id":646,"post_type":"nav_menu_item","original_id":640,"post_title":"Blog"}
+[11:11:41 UTC] [SUCCESS] Post imported successfully: ID 777, Type: sureforms_form, Original ID: 777 | Context: {"post_id":777,"post_type":"sureforms_form","original_id":777,"post_title":"Simple Contact Form"}
+[11:11:42 UTC] [SUCCESS] WXR import completed successfully | Context: {"xml_url":"\/var\/www\/html\/wp-content\/uploads\/2026\/12\/wxr-TuuKs8Wmc8ZCau9DVqtG.xml"}
+[11:11:43 UTC] [INFO] --- 
+[11:11:43 UTC] [INFO] Starting import options
+[11:11:43 UTC] [INFO] Importing site options | Context: {"options":[]}
+[11:11:43 UTC] [INFO] Starting site options import | Context: {"options_count":13}
+[11:11:43 UTC] [INFO] Old site options backed up
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"custom_logo"}
+[11:11:43 UTC] [INFO] Importing custom logo | Context: {"logo_id":""}
+[11:11:43 UTC] [INFO] Starting logo insertion process | Context: {"url":""}
+[11:11:43 UTC] [ERROR] Invalid image URL provided for import | Context: {"url":""}
+[11:11:43 UTC] [ERROR] Failed to insert logo: no attachment ID returned | Context: {"url":""}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"nav_menu_locations"}
+[11:11:43 UTC] [INFO] Setting navigation menu locations | Context: {"menu_count":3}
+[11:11:43 UTC] [INFO] Starting navigation menu location mapping | Context: {"total_locations":3}
+[11:11:43 UTC] [INFO] Menu location mapped successfully | Context: {"location":"primary","slug":"main-menu","menu_id":4}
+[11:11:43 UTC] [INFO] Menu location mapped successfully | Context: {"location":"mobile_menu","slug":"main-menu","menu_id":4}
+[11:11:43 UTC] [INFO] Menu location mapped successfully | Context: {"location":"footer_menu","slug":"main-menu","menu_id":4}
+[11:11:43 UTC] [SUCCESS] Navigation menu location mapping completed | Context: {"successful_mappings":3,"failed_locations":[],"total_locations":3}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"show_on_front"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"show_on_front"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"page_on_front"}
+[11:11:43 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_on_front","option_value":"Home"}
+[11:11:43 UTC] [INFO] Looking up page by title for option update | Context: {"option_name":"page_on_front","option_value":"Home"}
+[11:11:43 UTC] [SUCCESS] Page ID updated successfully in options | Context: {"option_name":"page_on_front","page_title":"Home","page_id":634}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"page_for_posts"}
+[11:11:43 UTC] [INFO] Updating page ID option | Context: {"option_name":"page_for_posts","option_value":"Blog"}
+[11:11:43 UTC] [INFO] Looking up page by title for option update | Context: {"option_name":"page_for_posts","option_value":"Blog"}
+[11:11:43 UTC] [SUCCESS] Page ID updated successfully in options | Context: {"option_name":"page_for_posts","page_title":"Blog","page_id":645}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"site_title"}
+[11:11:43 UTC] [INFO] Updating site title | Context: {"site_title":"Flavio Restaurant"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"astra-color-palettes"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-color-palettes"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"astra-typography-presets"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"astra-typography-presets"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"srfm_general_settings_options"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"srfm_general_settings_options"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"get_default_dynamic_block_option"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"get_default_dynamic_block_option"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"srfm_default_dynamic_block_option"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"srfm_email_summary_settings_options"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"srfm_email_summary_settings_options"}
+[11:11:43 UTC] [INFO] Processing option | Context: {"option_name":"srfm_security_settings_options"}
+[11:11:43 UTC] [INFO] Updating standard option | Context: {"option_name":"srfm_security_settings_options"}
+[11:11:43 UTC] [INFO] Running st_importer_import_site_options action
+[11:11:43 UTC] [SUCCESS] Classic templates WooCommerce options import completed successfully
+[11:11:43 UTC] [SUCCESS] Site options import completed successfully | Context: {"processed_count":13,"skipped_count":0,"total_count":13}
+[11:11:43 UTC] [SUCCESS] Site options Imported!
+[11:11:44 UTC] [INFO] --- 
+[11:11:44 UTC] [INFO] Starting import widgets
+[11:11:44 UTC] [INFO] Importing widgets
+[11:11:44 UTC] [INFO] Starting widgets import
+[11:11:44 UTC] [INFO] Processing widget data | Context: {"data_type":"string","widgets_data_type":"string"}
+[11:11:44 UTC] [INFO] Parsing widget data from JSON string
+[11:11:44 UTC] [INFO] Importing widget data via ST_Widget_Importer
+[11:11:44 UTC] [INFO] Starting widget import process
+[11:11:44 UTC] [INFO] Checking available widgets | Context: {"widget_control_count":22}
+[11:11:44 UTC] [INFO] Widget availability check completed | Context: {"available_widget_count":18,"available_widgets":["pages","calendar","archives","media_audio","media_image","media_gallery","media_video","meta","search","text","categories","recent-posts","recent-comments","rss","tag_cloud","nav_menu","custom_html","block"]}
+[11:11:44 UTC] [INFO] Loaded widget configuration | Context: {"available_widget_types":18,"sidebar_count":3}
+[11:11:44 UTC] [INFO] Processing sidebars from import data | Context: {"sidebar_count_in_data":1}
+[11:11:44 UTC] [INFO] Processing sidebar: sidebar-1 | Context: {"sidebar_name":"Main Sidebar","widget_count":5,"availability":"available"}
+[11:11:44 UTC] [INFO] Processing widget: block-2 | Context: {"widget_type":"block","instance_id":"2","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [WARNING] Duplicate widget skipped: block-2 | Context: {"widget_type":"block","existing_instance_id":"block-2","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [INFO] Processing widget: block-3 | Context: {"widget_type":"block","instance_id":"3","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [WARNING] Duplicate widget skipped: block-3 | Context: {"widget_type":"block","existing_instance_id":"block-3","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [INFO] Processing widget: block-4 | Context: {"widget_type":"block","instance_id":"4","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [WARNING] Duplicate widget skipped: block-4 | Context: {"widget_type":"block","existing_instance_id":"block-4","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [INFO] Processing widget: block-5 | Context: {"widget_type":"block","instance_id":"5","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [WARNING] Duplicate widget skipped: block-5 | Context: {"widget_type":"block","existing_instance_id":"block-5","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [INFO] Processing widget: block-6 | Context: {"widget_type":"block","instance_id":"6","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [WARNING] Duplicate widget skipped: block-6 | Context: {"widget_type":"block","existing_instance_id":"block-6","sidebar_id":"sidebar-1"}
+[11:11:44 UTC] [INFO] Widget import process completed | Context: {"total_sidebars_processed":1,"successful_imports":0,"warnings":5,"errors":0,"total_widgets_processed":5}
+[11:11:44 UTC] [INFO] Retrieving current sidebars and widgets
+[11:11:44 UTC] [INFO] Backing up old widgets data | Context: {"sidebars_count":9}
+[11:11:44 UTC] [SUCCESS] Widgets import completed successfully
+[11:11:44 UTC] [SUCCESS] Widget Imported!
+[11:11:44 UTC] [INFO] --- 
+[11:11:44 UTC] [INFO] Starting page builder batch processing for Gutenberg
+[11:11:44 UTC] [INFO] Gutenberg batch processing started
+[11:11:44 UTC] [INFO] Gutenberg posts retrieved for processing | Context: {"post_count":12,"post_types":"page, post, wp_block, wp_template, wp_navigation, wp_template_part, wp_global_styles, sc_form, spectra-popup, suredonation_cmpgn, suredonation_form, sfwd-courses, sfwd-lessons, sfwd-topic, sfwd-quiz, sfwd-certificates, sfwd-assignment"}
+[11:11:44 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":645}
+[11:11:44 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":645}
+[11:11:45 UTC] [INFO] Starting link extraction and replacement process
+[11:11:45 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:45 UTC] [INFO] No links found in content, skipping replacement
+[11:11:45 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":645}
+[11:11:45 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":645}
+[11:11:45 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":247}
+[11:11:45 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":247}
+[11:11:45 UTC] [INFO] Starting link extraction and replacement process
+[11:11:45 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:45 UTC] [INFO] No links found in content, skipping replacement
+[11:11:45 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":247}
+[11:11:45 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":247}
+[11:11:45 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":298}
+[11:11:45 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":298}
+[11:11:46 UTC] [INFO] Starting link extraction and replacement process
+[11:11:46 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[11:11:46 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[11:11:46 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/cta.jpg
+[11:11:46 UTC] [INFO] Image already exists in media library (ID: 92), skipping download
+[11:11:46 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[11:11:46 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[11:11:46 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":298}
+[11:11:46 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":298}
+[11:11:46 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":639}
+[11:11:46 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":639}
+[11:11:46 UTC] [INFO] Starting link extraction and replacement process
+[11:11:46 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:46 UTC] [INFO] No links found in content, skipping replacement
+[11:11:46 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":639}
+[11:11:46 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":639}
+[11:11:46 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":246}
+[11:11:46 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":246}
+[11:11:46 UTC] [INFO] Starting link extraction and replacement process
+[11:11:46 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:46 UTC] [INFO] No links found in content, skipping replacement
+[11:11:46 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":246}
+[11:11:46 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":246}
+[11:11:46 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":244}
+[11:11:46 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":244}
+[11:11:47 UTC] [INFO] Starting link extraction and replacement process
+[11:11:47 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:47 UTC] [INFO] No links found in content, skipping replacement
+[11:11:47 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":244}
+[11:11:47 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":244}
+[11:11:47 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":638}
+[11:11:47 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":638}
+[11:11:47 UTC] [INFO] Starting link extraction and replacement process
+[11:11:47 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:47 UTC] [INFO] No links found in content, skipping replacement
+[11:11:47 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":638}
+[11:11:47 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":638}
+[11:11:47 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":637}
+[11:11:47 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":637}
+[11:11:48 UTC] [INFO] Starting link extraction and replacement process
+[11:11:48 UTC] [INFO] Links discovered in content | Context: {"total_links":1}
+[11:11:48 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":1}
+[11:11:48 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/contact-1024x511.jpg
+[11:11:48 UTC] [INFO] Image already exists in media library (ID: 57), skipping download
+[11:11:48 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":1}
+[11:11:48 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":1}
+[11:11:48 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":637}
+[11:11:49 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":637}
+[11:11:49 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":636}
+[11:11:49 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":636}
+[11:11:50 UTC] [INFO] Starting link extraction and replacement process
+[11:11:50 UTC] [INFO] Links discovered in content | Context: {"total_links":3}
+[11:11:50 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":3}
+[11:11:50 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/menu-01-1024x606.jpg
+[11:11:50 UTC] [INFO] Image already exists in media library (ID: 81), skipping download
+[11:11:50 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/dishes.jpg
+[11:11:50 UTC] [INFO] Image already exists in media library (ID: 117), skipping download
+[11:11:50 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/menu-02-1024x683.jpg
+[11:11:50 UTC] [INFO] Image already exists in media library (ID: 82), skipping download
+[11:11:51 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":3}
+[11:11:51 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":3}
+[11:11:51 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":636}
+[11:11:51 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":636}
+[11:11:51 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":635}
+[11:11:51 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":635}
+[11:11:52 UTC] [INFO] Starting link extraction and replacement process
+[11:11:52 UTC] [INFO] Links discovered in content | Context: {"total_links":11}
+[11:11:52 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":11}
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/about-us-1024x683.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 76), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/our-story.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 85), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/offer-01.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 83), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/offer-02.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 84), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/about.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 77), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-01.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 86), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-02.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 87), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-03.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 88), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-04.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 89), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-05.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 90), skipping download
+[11:11:52 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/team-skip-06.jpg
+[11:11:52 UTC] [INFO] Image already exists in media library (ID: 91), skipping download
+[11:11:52 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":11}
+[11:11:52 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":11}
+[11:11:52 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":635}
+[11:11:53 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":635}
+[11:11:53 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":634}
+[11:11:53 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":634}
+[11:11:54 UTC] [INFO] Starting link extraction and replacement process
+[11:11:54 UTC] [INFO] Links discovered in content | Context: {"total_links":5}
+[11:11:54 UTC] [INFO] Downloading images through ST_Image_Importer | Context: {"image_count":5}
+[11:11:54 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/hero.jpg
+[11:11:54 UTC] [INFO] Image already exists in media library (ID: 79), skipping download
+[11:11:54 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/offer-01.jpg
+[11:11:54 UTC] [INFO] Image already exists in media library (ID: 83), skipping download
+[11:11:54 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/offer-02.jpg
+[11:11:54 UTC] [INFO] Image already exists in media library (ID: 84), skipping download
+[11:11:54 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/dishes.jpg
+[11:11:54 UTC] [INFO] Image already exists in media library (ID: 117), skipping download
+[11:11:54 UTC] [INFO] Starting image import for URL: http://s3-restaurant2.ziptemplates.top/wp-content/uploads/2023/09/chef-1024x755.jpg
+[11:11:54 UTC] [INFO] Image already exists in media library (ID: 78), skipping download
+[11:11:54 UTC] [INFO] Starting link replacements in content | Context: {"replacements_count":5}
+[11:11:54 UTC] [SUCCESS] Link replacement process completed | Context: {"total_replacements":5}
+[11:11:54 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":634}
+[11:11:54 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":634}
+[11:11:54 UTC] [INFO] Processing Gutenberg post | Context: {"post_id":633}
+[11:11:54 UTC] [INFO] Updating post content (first pass) | Context: {"post_id":633}
+[11:11:54 UTC] [INFO] Starting link extraction and replacement process
+[11:11:54 UTC] [INFO] Links discovered in content | Context: {"total_links":0}
+[11:11:54 UTC] [INFO] No links found in content, skipping replacement
+[11:11:54 UTC] [INFO] Updating post content (second pass with link replacements) | Context: {"post_id":633}
+[11:11:54 UTC] [SUCCESS] Successfully completed processing Gutenberg post | Context: {"post_id":633}
+[11:11:54 UTC] [SUCCESS] Gutenberg batch processing completed successfully | Context: {"posts_processed":12}
+[11:11:54 UTC] [SUCCESS] Gutenberg batch completed.
+[11:11:55 UTC] [INFO] --- 
+[11:11:55 UTC] [INFO] Starting image replacement batch processing - step: pages
+[11:11:55 UTC] [INFO] Starting page image replacement
+[11:11:55 UTC] [INFO] ST_Replace_Blocks_Images instance created
+[11:11:55 UTC] [INFO] Processing pages | Context: {"pages_count":5,"plugin_type":"blocks"}
+[11:11:55 UTC] [INFO] Starting parse_replace_images for post ID: 634
+[11:11:55 UTC] [INFO] Parsed 13 blocks from post content
+[11:11:55 UTC] [INFO] Processing 13 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 3 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 3 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/buttons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/buttons
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/button
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/button
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/button
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/button
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] Found background image to replace: http://localhost:8080/wp-content/uploads/2023/09/hero.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 0
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 6
+[11:11:55 UTC] [INFO] Successfully replaced v3 container background image - Old: http://localhost:8080/wp-content/uploads/2023/09/hero.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-41818285.jpeg
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 3 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 3 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/buttons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/buttons
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/button
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/button
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:55 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:55 UTC] [INFO] Starting parse_core_image
+[11:11:55 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/offer-01.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 1
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 7
+[11:11:55 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:55 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/offer-01.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-3928854.png
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:55 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:55 UTC] [INFO] Starting parse_core_image
+[11:11:55 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/offer-02.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 2
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 8
+[11:11:55 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:55 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/offer-02.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-30858402.jpeg
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #4
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:55 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:55 UTC] [INFO] Starting parse_core_image
+[11:11:55 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 3
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 9
+[11:11:55 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:55 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-30858420.jpeg
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/separator
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/separator
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 4 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 4 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/separator
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/separator
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 4 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 4 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #5 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #6 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #6
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/buttons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/buttons
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/button
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/button
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #7 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #8 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #8
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:55 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:55 UTC] [INFO] Starting parse_core_image
+[11:11:55 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/chef-1024x755.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 4
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 10
+[11:11:55 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:55 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/chef-1024x755.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-28674541.jpeg
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #9 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #10 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #10
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 2 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 4 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 4 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/icons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icons
+[11:11:55 UTC] [INFO] Processing 5 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 5 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #4 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 4 inner blocks for block #1
+[11:11:55 UTC] [INFO] Processing 4 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/icons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icons
+[11:11:55 UTC] [INFO] Processing 5 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 5 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Processing block #4 - Block type: spectra/icon
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #3 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Processing block #11 - Block type: 
+[11:11:55 UTC] [INFO] Checking block for image replacement: 
+[11:11:55 UTC] [INFO] Processing block #12 - Block type: core/block
+[11:11:55 UTC] [INFO] Found reusable block with ID: 298
+[11:11:55 UTC] [INFO] Added reusable block to tracking list: 298
+[11:11:55 UTC] [INFO] Starting parse_replace_images for post ID: 298
+[11:11:55 UTC] [INFO] Parsed 1 blocks from post content
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] Found background image to replace: http://localhost:8080/wp-content/uploads/2023/09/cta.jpg
+[11:11:55 UTC] [INFO] Retrieved replacement image from index: 5
+[11:11:55 UTC] [INFO] Successfully downloaded image with ID: 11
+[11:11:55 UTC] [INFO] Successfully replaced v3 container background image - Old: http://localhost:8080/wp-content/uploads/2023/09/cta.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-34541595.jpeg
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:55 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:55 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:55 UTC] [INFO] Processing 3 inner blocks for block #0
+[11:11:55 UTC] [INFO] Processing 3 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:55 UTC] [INFO] Processing block #2 - Block type: spectra/buttons
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/buttons
+[11:11:55 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:55 UTC] [INFO] Processing 1 blocks for updates
+[11:11:55 UTC] [INFO] Processing block #0 - Block type: spectra/button
+[11:11:55 UTC] [INFO] Checking block for image replacement: spectra/button
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:55 UTC] [INFO] Serialized updated blocks into content
+[11:11:55 UTC] [INFO] Starting replace_content_glitch
+[11:11:55 UTC] [INFO] Completed replace_content_glitch
+[11:11:55 UTC] [INFO] Completed parse_replace_images for post ID: 298
+[11:11:55 UTC] [INFO] Successfully updated reusable block ID: 298
+[11:11:55 UTC] [INFO] Checking block for image replacement: core/block
+[11:11:55 UTC] [INFO] Completed get_updated_blocks - Processed: 13, Skipped: 0
+[11:11:55 UTC] [INFO] Serialized updated blocks into content
+[11:11:55 UTC] [INFO] Starting replace_content_glitch
+[11:11:55 UTC] [INFO] Completed replace_content_glitch
+[11:11:55 UTC] [INFO] Completed parse_replace_images for post ID: 634
+[11:11:56 UTC] [INFO] Updated page content | Context: {"post_id":634}
+[11:11:56 UTC] [INFO] Starting parse_replace_images for post ID: 645
+[11:11:56 UTC] [INFO] Parsed 0 blocks from post content
+[11:11:56 UTC] [INFO] Processing 0 blocks for updates
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 0, Skipped: 0
+[11:11:56 UTC] [INFO] Serialized updated blocks into content
+[11:11:56 UTC] [INFO] Starting replace_content_glitch
+[11:11:56 UTC] [INFO] Completed replace_content_glitch
+[11:11:56 UTC] [INFO] Completed parse_replace_images for post ID: 645
+[11:11:56 UTC] [INFO] Updated page content | Context: {"post_id":645}
+[11:11:56 UTC] [INFO] Starting parse_replace_images for post ID: 637
+[11:11:56 UTC] [INFO] Parsed 7 blocks from post content
+[11:11:56 UTC] [INFO] Processing 7 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:56 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:56 UTC] [INFO] Starting parse_core_image
+[11:11:56 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/contact-1024x511.jpg
+[11:11:56 UTC] [INFO] Retrieved replacement image from index: 6
+[11:11:56 UTC] [INFO] Successfully downloaded image with ID: 12
+[11:11:56 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:56 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/contact-1024x511.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-11974635.jpeg
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: 
+[11:11:56 UTC] [INFO] Checking block for image replacement: 
+[11:11:56 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 5 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 5 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 3 inner blocks for block #3
+[11:11:56 UTC] [INFO] Processing 3 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #2 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #4
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/icons
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icons
+[11:11:56 UTC] [INFO] Processing 5 inner blocks for block #1
+[11:11:56 UTC] [INFO] Processing 5 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/icon
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/icon
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:56 UTC] [INFO] Processing block #2 - Block type: spectra/icon
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:56 UTC] [INFO] Processing block #3 - Block type: spectra/icon
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:56 UTC] [INFO] Processing block #4 - Block type: spectra/icon
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/icon
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #3 - Block type: 
+[11:11:56 UTC] [INFO] Checking block for image replacement: 
+[11:11:56 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #4
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 1 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/google-map
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/google-map
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:56 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:56 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:56 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:56 UTC] [INFO] Processing 2 blocks for updates
+[11:11:56 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:56 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #1 - Block type: core/shortcode
+[11:11:56 UTC] [INFO] Checking block for image replacement: core/shortcode
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:56 UTC] [INFO] Processing block #5 - Block type: 
+[11:11:56 UTC] [INFO] Checking block for image replacement: 
+[11:11:56 UTC] [INFO] Processing block #6 - Block type: core/block
+[11:11:56 UTC] [INFO] Found reusable block with ID: 298
+[11:11:56 UTC] [INFO] Reusable block already processed, skipping ID: 298
+[11:11:56 UTC] [INFO] Completed get_updated_blocks - Processed: 6, Skipped: 0
+[11:11:56 UTC] [INFO] Serialized updated blocks into content
+[11:11:56 UTC] [INFO] Starting replace_content_glitch
+[11:11:56 UTC] [INFO] Completed replace_content_glitch
+[11:11:56 UTC] [INFO] Completed parse_replace_images for post ID: 637
+[11:11:57 UTC] [INFO] Updated page content | Context: {"post_id":637}
+[11:11:57 UTC] [INFO] Starting parse_replace_images for post ID: 636
+[11:11:57 UTC] [INFO] Parsed 11 blocks from post content
+[11:11:57 UTC] [INFO] Processing 11 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:57 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:57 UTC] [INFO] Starting parse_core_image
+[11:11:57 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/menu-01-1024x606.jpg
+[11:11:57 UTC] [INFO] Retrieved replacement image from index: 7
+[11:11:57 UTC] [INFO] Successfully downloaded image with ID: 13
+[11:11:57 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:57 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/menu-01-1024x606.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-37303315.jpeg
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: 
+[11:11:57 UTC] [INFO] Checking block for image replacement: 
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:57 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:57 UTC] [INFO] Starting parse_core_image
+[11:11:57 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg
+[11:11:57 UTC] [INFO] Retrieved replacement image from index: 8
+[11:11:57 UTC] [INFO] Successfully downloaded image with ID: 14
+[11:11:57 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:57 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-41839104.jpeg
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 4 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 4 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 4 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 4 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: 
+[11:11:57 UTC] [INFO] Checking block for image replacement: 
+[11:11:57 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #4
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:57 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:57 UTC] [INFO] Starting parse_core_image
+[11:11:57 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/menu-02-1024x683.jpg
+[11:11:57 UTC] [INFO] Retrieved replacement image from index: 9
+[11:11:57 UTC] [INFO] Successfully downloaded image with ID: 15
+[11:11:57 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:57 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/menu-02-1024x683.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-33430558.jpeg
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #5 - Block type: 
+[11:11:57 UTC] [INFO] Checking block for image replacement: 
+[11:11:57 UTC] [INFO] Processing block #6 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #6
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 5 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 5 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/separator
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/separator
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #4
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 5 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 5 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/separator
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/separator
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #4
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 5, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:57 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:57 UTC] [INFO] Starting parse_core_image
+[11:11:57 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg
+[11:11:57 UTC] [INFO] Retrieved replacement image from index: 10
+[11:11:57 UTC] [INFO] Successfully downloaded image with ID: 16
+[11:11:57 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:57 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/dishes.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-41839103.jpeg
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #7 - Block type: 
+[11:11:57 UTC] [INFO] Checking block for image replacement: 
+[11:11:57 UTC] [INFO] Processing block #8 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 1 inner blocks for block #8
+[11:11:57 UTC] [INFO] Processing 1 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 3 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 3 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 4 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 4 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 4 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 4 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 4 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 4 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #3 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #3
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:57 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:57 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:57 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:57 UTC] [INFO] Processing 2 blocks for updates
+[11:11:57 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:57 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 4, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:57 UTC] [INFO] Processing block #9 - Block type: 
+[11:11:57 UTC] [INFO] Checking block for image replacement: 
+[11:11:57 UTC] [INFO] Processing block #10 - Block type: core/block
+[11:11:57 UTC] [INFO] Found reusable block with ID: 298
+[11:11:57 UTC] [INFO] Reusable block already processed, skipping ID: 298
+[11:11:57 UTC] [INFO] Completed get_updated_blocks - Processed: 10, Skipped: 0
+[11:11:57 UTC] [INFO] Serialized updated blocks into content
+[11:11:57 UTC] [INFO] Starting replace_content_glitch
+[11:11:57 UTC] [INFO] Completed replace_content_glitch
+[11:11:57 UTC] [INFO] Completed parse_replace_images for post ID: 636
+[11:11:58 UTC] [INFO] Updated page content | Context: {"post_id":636}
+[11:11:58 UTC] [INFO] Starting parse_replace_images for post ID: 635
+[11:11:58 UTC] [INFO] Parsed 11 blocks from post content
+[11:11:58 UTC] [INFO] Processing 11 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/about-us-1024x683.jpg
+[11:11:58 UTC] [INFO] Retrieved replacement image from index: 11
+[11:11:58 UTC] [INFO] Successfully downloaded image with ID: 17
+[11:11:58 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:58 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/about-us-1024x683.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-8414681.jpeg
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: 
+[11:11:58 UTC] [INFO] Checking block for image replacement: 
+[11:11:58 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #2
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/our-story.jpg
+[11:11:58 UTC] [INFO] Retrieved replacement image from index: 12
+[11:11:58 UTC] [INFO] Successfully downloaded image with ID: 18
+[11:11:58 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:58 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/our-story.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-9609865.jpeg
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 3 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 3 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #2 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #3 - Block type: 
+[11:11:58 UTC] [INFO] Checking block for image replacement: 
+[11:11:58 UTC] [INFO] Processing block #4 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #4
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/offer-01.jpg
+[11:11:58 UTC] [INFO] Retrieved replacement image from index: 13
+[11:11:58 UTC] [INFO] Successfully downloaded image with ID: 19
+[11:11:58 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:58 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/offer-01.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-28674559.jpeg
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Found image to replace: http://localhost:8080/wp-content/uploads/2023/09/offer-02.jpg
+[11:11:58 UTC] [INFO] Retrieved replacement image from index: 14
+[11:11:58 UTC] [INFO] Successfully downloaded image with ID: 20
+[11:11:58 UTC] [INFO] Replaced image URL in 1 inner content items
+[11:11:58 UTC] [INFO] Successfully replaced core image - Old: http://localhost:8080/wp-content/uploads/2023/09/offer-02.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-36701469.jpeg
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #5 - Block type: 
+[11:11:58 UTC] [INFO] Checking block for image replacement: 
+[11:11:58 UTC] [INFO] Processing block #6 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #6
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] Found background image to replace: http://localhost:8080/wp-content/uploads/2023/09/about.jpg
+[11:11:58 UTC] [INFO] Retrieved replacement image from index: 15
+[11:11:58 UTC] [INFO] Successfully downloaded image with ID: 21
+[11:11:58 UTC] [INFO] Successfully replaced v3 container background image - Old: http://localhost:8080/wp-content/uploads/2023/09/about.jpg, New: http://localhost:8080/wp-content/uploads/2026/12/pexels-photo-19081127.jpeg
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #7 - Block type: 
+[11:11:58 UTC] [INFO] Checking block for image replacement: 
+[11:11:58 UTC] [INFO] Processing block #8 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #8
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 3 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 3 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 3 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 3 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #2 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #2
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 1 inner blocks for block #0
+[11:11:58 UTC] [INFO] Processing 1 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: core/image
+[11:11:58 UTC] [INFO] Checking block for image replacement: core/image
+[11:11:58 UTC] [INFO] Starting parse_core_image
+[11:11:58 UTC] [INFO] Skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/container
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/container
+[11:11:58 UTC] [INFO] Starting parse_spectra_v3_container
+[11:11:58 UTC] [INFO] No background image or skipable image, returning block unchanged
+[11:11:58 UTC] [INFO] Processing 2 inner blocks for block #1
+[11:11:58 UTC] [INFO] Processing 2 blocks for updates
+[11:11:58 UTC] [INFO] Processing block #0 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Processing block #1 - Block type: spectra/content
+[11:11:58 UTC] [INFO] Checking block for image replacement: spectra/content
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 3, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 2, Skipped: 0
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 1, Skipped: 0
+[11:11:58 UTC] [INFO] Processing block #9 - Block type: 
+[11:11:58 UTC] [INFO] Checking block for image replacement: 
+[11:11:58 UTC] [INFO] Processing block #10 - Block type: core/block
+[11:11:58 UTC] [INFO] Found reusable block with ID: 298
+[11:11:58 UTC] [INFO] Reusable block already processed, skipping ID: 298
+[11:11:58 UTC] [INFO] Completed get_updated_blocks - Processed: 10, Skipped: 0
+[11:11:58 UTC] [INFO] Serialized updated blocks into content
+[11:11:58 UTC] [INFO] Starting replace_content_glitch
+[11:11:58 UTC] [INFO] Completed replace_content_glitch
+[11:11:58 UTC] [INFO] Completed parse_replace_images for post ID: 635
+[11:11:59 UTC] [INFO] Updated page content | Context: {"post_id":635}
+[11:11:59 UTC] [SUCCESS] Page image replacement completed | Context: {"success_count":5}
+[11:11:59 UTC] [INFO] Image replacement step complete: pages
+[11:11:59 UTC] [SUCCESS] Pages are replaced
+[11:11:59 UTC] [INFO] --- 
+[11:11:59 UTC] [INFO] Starting image replacement batch processing - step: posts
+[11:11:59 UTC] [INFO] Starting post image replacement | Context: {"post_count":3}
+[11:11:59 UTC] [SUCCESS] Successfully set featured image | Context: {"post_id":247,"attachment_id":22}
+[11:11:59 UTC] [SUCCESS] Successfully set featured image | Context: {"post_id":246,"attachment_id":23}
+[11:11:59 UTC] [SUCCESS] Successfully set featured image | Context: {"post_id":244,"attachment_id":24}
+[11:11:59 UTC] [SUCCESS] Post image replacement completed | Context: {"processed_count":3}
+[11:11:59 UTC] [INFO] Image replacement step complete: posts
+[11:11:59 UTC] [SUCCESS] Posts are replaced
+[11:12:00 UTC] [INFO] --- 
+[11:12:00 UTC] [INFO] Starting image replacement batch processing - step: customizer
+[11:12:00 UTC] [INFO] Starting customizer image replacement
+[11:12:00 UTC] [INFO] Skipping astra option update - image ID is 0
+[11:12:00 UTC] [INFO] Updated customizer option | Context: {"option_name":"footer-bg-obj-responsive"}
+[11:12:00 UTC] [SUCCESS] Successfully updated astra option | Context: {"attachment_id":25}
+[11:12:00 UTC] [INFO] Updated customizer option | Context: {"option_name":"ast-dynamic-archive-post-banner-custom-bg"}
+[11:12:00 UTC] [INFO] Starting social options update | Context: {"options_count":0}
+[11:12:00 UTC] [INFO] No social options to update
+[11:12:00 UTC] [SUCCESS] Customizer image replacement completed
+[11:12:00 UTC] [INFO] Image replacement step complete: customizer
+[11:12:00 UTC] [SUCCESS] Customizer images replaced.
+[11:12:01 UTC] [INFO] --- 
+[11:12:01 UTC] [INFO] Starting image replacement batch processing - step: cleanup
+[11:12:01 UTC] [INFO] Starting cleanup of old images
+[11:12:01 UTC] [INFO] Processing old image URLs | Context: {"old_image_count":0}
+[11:12:01 UTC] [INFO] Old images deleted | Context: {"deleted_count":0}
+[11:12:01 UTC] [INFO] Cleanup options removed
+[11:12:01 UTC] [INFO] Image replacement step complete: cleanup
+[11:12:01 UTC] [SUCCESS] Image replacement cleanup complete.
+[11:12:01 UTC] [INFO] --- 
+[11:12:01 UTC] [INFO] Starting import end process
+[11:12:01 UTC] [INFO] Finalizing import process
+[11:12:01 UTC] [INFO] Setting permalink structure to post name
+[11:12:01 UTC] [INFO] Executing import complete actions
+[11:12:01 UTC] [SUCCESS] Import completed successfully!
+[11:12:02 UTC] [INFO] --- 
+[11:12:02 UTC] [INFO] Setting site data: site-colors
+[11:12:03 UTC] [INFO] --- 
+[11:12:03 UTC] [INFO] Setting site data: site-title
+[11:12:03 UTC] [INFO] --- 
+[11:12:03 UTC] [INFO] Setting site data: site-typography
+[11:12:04 UTC] [INFO] --- 
+[11:12:04 UTC] [SUCCESS] Import completed successfully!
+[11:12:07 UTC] [INFO] Import process completed. Cleaning up log file option.
