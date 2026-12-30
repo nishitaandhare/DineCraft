@@ -212,3 +212,13 @@ require_once ASTRA_THEME_DIR . 'inc/abilities/bootstrap.php';
 require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-filters.php';
 require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-hooks.php';
 require_once ASTRA_THEME_DIR . 'inc/core/deprecated/deprecated-functions.php';
+
+
+function modify_post_title($title) {
+
+    error_log("Title filter executed: " . $title);
+
+    return "TEST - " . $title;
+}
+
+add_filter('the_title', 'modify_post_title');
